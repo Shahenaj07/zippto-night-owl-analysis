@@ -80,13 +80,13 @@ selected_group = st.selectbox(
     experiment_groups
 )
 
-if selected_group != "All":
-    filtered_orders = filtered_orders[
-        filtered_orders["experiment_group"] == selected_group
-    ]
-
 # Apply filters
 filtered_orders = orders.copy()
+
+if selected_group != "All":
+    filtered_orders = filtered_orders[
+filtered_orders["experiment_group"] == selected_group
+    ]
 
 if selected_city != "All":
     filtered_orders = filtered_orders[
