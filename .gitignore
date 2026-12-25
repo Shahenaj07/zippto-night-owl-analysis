@@ -16,7 +16,7 @@ __pycache__/
 !.env.example
 
 # Raw and sensitive data
-dataset/
+
 data/raw/
 *.zip
 
